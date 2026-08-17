@@ -6,7 +6,11 @@ const admin = require('firebase-admin');
 const helmet = require('helmet'); // Security headers
 const rateLimit = require('express-rate-limit'); // Rate limiting
 const cloudinary = require('cloudinary').v2; // Yeh add karein
+const { inject } = require('@vercel/analytics'); // Vercel Web Analytics
 require('dotenv').config();
+
+// Initialize Vercel Web Analytics
+inject();
 
 
 // Yeh bhi top par hi add kar dein
